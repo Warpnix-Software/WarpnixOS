@@ -1,0 +1,31 @@
+# branding.desc on Warpnix-os penguins-eggs 26.6.2
+---
+componentName: eggs
+images:
+  productIcon: eggs-logo.png
+  productLogo: eggs-logo.png
+  productWelcome: welcome.png
+slideshow: show.qml
+slideshowAPI: 1
+strings:
+  bootloaderEntryName: Warpnix-os
+  knownIssuesUrl: https://github.com/pieroproietti/penguins-eggs/issues/
+  productName: WARPNIX OS BELLATRIX WARPNIXOS
+  productUrl: https://www.warpnix-os.lovable.app
+  releaseNotesUrl: https://bugs.launchpad.net/ubuntu/
+  shortProductName: warpnix os bellatrix WarpnixOS
+  shortVersion: 2026.12.10
+  shortVersionedName: WARPNIX OS BELLATRIX WARPNIXOS 2026-12-10
+  supportUrl: https://help.ubuntu.com/
+  version: '2026-12-10'
+  versionedName: warpnix os bellatrix WarpnixOS (2026.12.10)
+style:
+  SidebarBackground: '#292F34'
+  sidebarBackground: '#292F34'
+  SidebarBackgroundCurrent: '#D35400'
+  sidebarBackgroundCurrent: '#D35400'
+  SidebarText: '#FFFFFF'
+  sidebarText: '#FFFFFF'
+  SidebarTextCurrent: '#292F34'
+  sidebarTextCurrent: '#292F34'
+welcomeStyleCalamares: true

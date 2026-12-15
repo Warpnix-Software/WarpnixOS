@@ -1,0 +1,6 @@
+# Local deployment settings.
+# Configure these values for your own environment before use.
+
+remoteHost: ""
+remoteUser: ""
+remotePath: ""

@@ -1,0 +1,53 @@
+# WarpnixOS 2.0 'Bellatrix' - GRUB boot theme
+# Black, rainbow orbs, Verdana. Matches the Plymouth boot animation.
+
+title-text: ""
+desktop-image: "background.png"
+desktop-image-scale-method: "padding"
+desktop-image-h-align: "center"
+desktop-image-v-align: "center"
+desktop-color: "#000000"
+message-font: "Verdana Regular 20"
+message-color: "#8b98aa"
+terminal-font: "Verdana Regular 20"
+
++ boot_menu {
+    left = 92
+    top = 34%
+    width = 548
+    height = 40%
+    item_height = 56
+    item_padding = 20
+    item_icon_space = 0
+    item_spacing = 6
+    icon_width = 0
+    icon_height = 0
+    item_font = "Verdana Regular 24"
+    item_color = "#b9c6d6"
+    selected_item_font = "Verdana Bold 24"
+    selected_item_color = "#ffffff"
+    selected_item_pixmap_style = "select_*.png"
+}
+
++ label {
+    id = "__timeout__"
+    left = 60%
+    top = 100%-78
+    width = 34%
+    align = "right"
+    font = "Verdana Regular 20"
+    color = "#8b98aa"
+    text = "Booting in %d seconds"
+}
+
++ progress_bar {
+    id = "__timeout__"
+    left = 0
+    top = 100%-7
+    width = 100%
+    height = 7
+    show_text = false
+    bar_style = "progress_frame_*.png"
+    highlight_style = "progress_hl_*.png"
+    highlight_overlay = true
+}

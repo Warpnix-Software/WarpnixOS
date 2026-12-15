@@ -1,0 +1,20 @@
+# Build output
+/build/output/
+/build/work/
+/build/cache/
+/*.iso
+/*.iso.sha256
+/*.md5
+
+# Debian packaging output
+debian/.debhelper/
+debian/files
+*.deb
+*.changes
+*.buildinfo
+
+# Temporary files
+*.log
+*.tmp
+*~
+.DS_Store

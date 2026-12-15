@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Krill Installer
+Comment=GUI launcher for the Krill system installer (live session only)
+Exec=/usr/bin/krill-installer-gui.sh
+Icon=krill
+Terminal=false
+Categories=System;
+NoDisplay=true
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=3

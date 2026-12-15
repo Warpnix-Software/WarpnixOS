@@ -1,0 +1,6 @@
+[General]
+Name=WarpnixOS
+Version=2.0
+Variant=Core
+LogoPath=/usr/share/pixmaps/warpnix-logo.jpeg
+Website=https://github.com/Warpnix-Software/WarpnixOS
